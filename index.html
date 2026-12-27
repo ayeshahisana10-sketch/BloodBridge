@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Bridge | Every Drop Connects Lives</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">✚</span>
+            <span>Blood<span class="logo-red">Bridge</span></span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#how">How It Works</a>
+            <a href="#impact">Our Impact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a href="#request" class="nav-login">Request Blood</a>
+            <a href="#donate" class="nav-button">Become a Donor</a>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-tag">
+                <span class="pulse-dot"></span>
+                CONNECTING DONORS. SAVING LIVES.
+            </div>
+
+            <h1>
+                A Drop of Blood.<br>
+                <span>A World of Hope.</span>
+            </h1>
+
+            <p>
+                Every second matters when a life is at stake.
+                Blood Bridge connects blood donors with people
+                in need, making life-saving help easier and faster.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#donate" class="primary-button">
+                    Become a Donor <span>→</span>
+                </a>
+
+                <a href="#request" class="secondary-button">
+                    Request Blood
+                </a>
+            </div>
+
+            <div class="hero-trust">
+                <span class="trust-icon">♥</span>
+                <span>One donation can help save multiple lives.</span>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>GIVE BLOOD. GIVE HOPE.</span>
+            <span>EVERY DROP COUNTS ↓</span>
+        </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="intro section-padding" id="about">
+        <div class="section-label">WHY BLOOD BRIDGE</div>
+
+        <h2>
+            Bridging the gap between<br>
+            <span>donors and those in need.</span>
+        </h2>
+
+        <p class="intro-text">
+            Finding the right blood donor at the right time
+            should never be difficult. Blood Bridge aims to
+            make blood donation and blood requests more
+            accessible through a simple digital platform.
+        </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section-padding" id="how">
+        <div class="section-heading">
+            <div>
+                <div class="section-label">WHAT YOU CAN DO</div>
+                <h2>Be part of something <span>life-changing.</span></h2>
+            </div>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-icon red-icon">♥</div>
+                <h3>Become a Donor</h3>
+                <p>
+                    Register as a blood donor and help someone
+                    find the blood they urgently need.
+                </p>
+                <a href="#donate">Register as donor →</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">＋</div>
+                <h3>Request Blood</h3>
+                <p>
+                    Submit a blood requirement and connect
+                    with potential donors.
+                </p>
+                <a href="#request">Request blood →</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">◎</div>
+                <h3>Find Donors</h3>
+                <p>
+                    Discover potential donors based on blood
+                    group and location.
+                </p>
+                <a href="#request">Explore connections →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT SECTION -->
+    <section class="impact section-padding" id="impact">
+        <div class="impact-content">
+            <div class="section-label light-label">THE POWER OF DONATION</div>
+
+            <h2>
+                Small act.<br>
+                <span>Incredible impact.</span>
+            </h2>
+
+            <p>
+                Behind every blood donation is a chance for
+                someone to live another day, celebrate another
+                birthday, and spend more time with loved ones.
+            </p>
+
+            <a href="#donate" class="impact-button">
+                Make a Difference →
+            </a>
+        </div>
+
+        <div class="impact-visual">
+            <div class="impact-heart">♥</div>
+            <p>YOUR DONATION<br>MATTERS</p>
+        </div>
+    </section>
+
+    <!-- DONOR REGISTRATION -->
+    <section class="forms-section section-padding" id="donate">
+        <div class="section-label">JOIN OUR COMMUNITY</div>
+        <h2>Become a <span>Blood Donor.</span></h2>
+
+        <p class="form-description">
+            Take the first step towards helping someone in need.
+        </p>
+
+        <form class="main-form" id="donorForm">
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label for="donorName">Full Name</label>
+                    <input type="text" id="donorName"
+                        placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donorAge">Age</label>
+                    <input type="number" id="donorAge"
+                        placeholder="Enter your age"
+                        min="18" max="65" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donorEmail">Email ID</label>
+                    <input type="email" id="donorEmail"
+                        placeholder="Enter your email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donorPhone">Phone Number</label>
+                    <input type="tel" id="donorPhone"
+                        placeholder="Enter your phone number"
+                        pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donorBlood">Blood Group</label>
+                    <select id="donorBlood" required>
+                        <option value="">Select blood group</option>
+                        <option>A+</option>
+                        <option>A-</option>
+                        <option>B+</option>
+                        <option>B-</option>
+                        <option>O+</option>
+                        <option>O-</option>
+                        <option>AB+</option>
+                        <option>AB-</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="donorCity">City / Location</label>
+                    <input type="text" id="donorCity"
+                        placeholder="Enter your city" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="donorAvailability">Availability</label>
+                    <select id="donorAvailability" required>
+                        <option value="">Select availability</option>
+                        <option value="true">Available</option>
+                        <option value="false">Currently unavailable</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <button type="submit" class="form-button">
+                Register as a Donor →
+            </button>
+
+            <p class="form-message" id="donorMessage"></p>
+        </form>
+    </section>
+
+    <!-- BLOOD REQUEST -->
+    <section class="request-section section-padding" id="request">
+        <div class="request-content">
+            <div class="section-label light-label">NEED BLOOD?</div>
+
+            <h2>
+                Because every<br>
+                <span>second counts.</span>
+            </h2>
+
+            <p>
+                Looking for a blood donor? Share your requirement
+                and take the first step towards finding help.
+            </p>
+
+            <form id="requestForm" class="request-form">
+                <input type="text" id="patientName"
+                    placeholder="Patient name" required>
+
+                <select id="requestBlood" required>
+                    <option value="">Required blood group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                </select>
+
+                <input type="text" id="hospital"
+                    placeholder="Hospital / Location" required>
+
+                <input type="tel" id="contact"
+                    placeholder="Contact number"
+                    pattern="[0-9]{10}" required>
+
+                <button type="submit" class="request-button">
+                    Submit Blood Request →
+                </button>
+
+                <p class="form-message" id="requestMessage"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <a href="#home" class="logo footer-logo">
+            <span class="logo-icon">✚</span>
+            <span>Blood<span class="logo-red">Bridge</span></span>
+        </a>
+
+        <p>Every drop connects lives. Every donor creates hope.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#donate">Donate</a>
+            <a href="#request">Request Blood</a>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Blood Bridge. Made with ♥ to connect lives.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
